@@ -2,7 +2,8 @@
 
 I built this Excel dashboard to understand how Vrinda Store performed in 2022: who its customers are, where they buy from and how sales changed over the year.
 
-![Dashboard](dashboard.png)
+![Dashboard](<img width="1592" height="625" alt="Screenshot 2026-12-21 164856" src="https://github.com/user-attachments/assets/5b786c65-a310-40c5-94b8-5c14869fa90d" />
+.png)
 
 ## Questions I wanted to answer
 - How did sales and orders change month by month?
